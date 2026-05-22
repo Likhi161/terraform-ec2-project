@@ -1,0 +1,29 @@
+# Terraform Files
+
+.terraform/
+
+*.tfstate
+
+*.tfstate.*
+
+.terraform.lock.hcl
+
+# Variable Files
+
+*.tfvars
+
+# Crash Logs
+
+crash.log
+
+# Sensitive Files
+
+*.pem
+
+# VS Code
+
+.vscode/
+
+# IntelliJ
+
+.idea/
